@@ -1,0 +1,6 @@
+{
+  "name": "Verdant Ledger",
+  "description": "An editorial, responsive to-do list application with full CRUD synchronization via Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
